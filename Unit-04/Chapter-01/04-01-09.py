@@ -6,4 +6,4 @@ for i in range(num_ints):
     nums.append(num)
     
 sorted = sorted(nums)
-print(f'unsorted list: {nums} \n sorted list: {sorted}')
+print(f'unsorted list: {nums} \nsorted list: {sorted}')
